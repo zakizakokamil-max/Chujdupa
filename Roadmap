@@ -1,0 +1,19 @@
+# Code Helper
+
+**Code Helper** is a lightweight, active coding companion designed to give developers concise, real-time structural feedback while they write code—instead of passively generating entire files.
+
+## Features (Early MVP)
+- Scans Python files for common structural issues (e.g., overly long functions, bare `except` blocks, missing docstrings).
+- Prints short, actionable hints directly in the terminal.
+- Zero external dependencies (pure Python standard library).
+
+## Usage
+Run the analyzer from your terminal:
+
+    python analyzer.py example.py
+
+## Roadmap
+- [x] Basic AST-based checks for Python files
+- [ ] Watch mode for live feedback on file save
+- [ ] Support for additional languages (JavaScript / TypeScript)
+- [ ] VS Code extension wrapper
